@@ -1,5 +1,5 @@
 # Welcome to **DeepBrainz Universal AI** wiki!
-_Created by_ ## **DeepBrainz** aka **DeepBrainz Intelligent Systems**
+_Created by_  **DeepBrainz** aka **DeepBrainz Intelligent Systems**
 ![](https://avatars3.githubusercontent.com/t/2668574?s=280&v=4)
 A Future Revolutionary Startup, in World Industries, Building Tomorrow's State-of-the-art AI through the Cutting-Edge Technologies for, "Empowering Humanity!!!"
 Bangalore          [DeepBrainz | AngelList](https://angel.co/deep-brainz)           
